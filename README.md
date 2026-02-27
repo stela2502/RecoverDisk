@@ -6,6 +6,17 @@ It focuses on **robust, resumable copying** of all accessible data from one phys
 
 ---
 
+## ⚠️ Disclaimer
+
+This tool does **not guarantee full recovery**.
+
+If a disk is physically failing:
+
+* stop if clicking increases
+* consider imaging tools (e.g. ddrescue)
+
+---
+
 ## 🚀 Features
 
 * Copy all drive-letter volumes from one disk to another
@@ -212,16 +223,6 @@ Re-running the command will:
 Get-ChildItem I:\ -Recurse | Sort Length -Descending | Select -First 20
 ```
 
----
-
-## ⚠️ Disclaimer
-
-This tool does **not guarantee full recovery**.
-
-If a disk is physically failing:
-
-* stop if clicking increases
-* consider imaging tools (e.g. ddrescue)
 
 ---
 
